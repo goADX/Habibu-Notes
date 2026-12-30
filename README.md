@@ -5,8 +5,11 @@ the main folder shouldnt be used instead sub folders must be used
 
 /updates
 
+
 /about/goadx-page
+
 /about/dubah-page
+
 /about/meep-page
 
 etc
